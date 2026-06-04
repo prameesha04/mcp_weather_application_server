@@ -17,3 +17,5 @@ MCP servers can provides the functionalities like:
 1. Install uv if not available {curl -LsSf https://astral.sh.uv/install.sh | sh}
 2. Initialise the project with {uv init}
 3. Add the dependencies uv add {mcp["cli"] httpx}
+4. Create weather.py file with has content for our MCP server
+5. Run the script with the help of 
